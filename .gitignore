@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# MacOS
+.DS_Store
+
+# Frontend
+node_modules/
+
+# ML models
+*.pt
